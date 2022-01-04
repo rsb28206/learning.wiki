@@ -21,38 +21,41 @@ Dockerを使用し、ローカルでAPIサーバーを構築し、Postmanなど�
 ## セットアップ
 
 1. 本レポジトリのCodeをクローンします repo: `git clone https://github.com/rsb28206/learning.git`
-2. ルートディレクトに移動します
+2. ルートディレクトに移動
     ```
     cd learning
     ```
-3. Update your vendor files. Run:
+3. .envコピー
     ```
-    composer update
+    cp .env.example .env
     ```
-
-4. Run Docker compose:
+4. Docker起動
     ```
     docker-compose up -d
     ```
-
-5. Run database migration:
+5. APP_KEY発行
     ```
-    php artisan migrate
+    docker-compose exec app php artisan key:generate
+    # .envファイルのAPP_KEY=の後ろに文字列が追加されているのを確認する
+    ```
+6. ベンダーインストール
+    ```
+    docker-compose exec app composer install
+    ```
+7. マイグレーション
+    ```
+    docker-compose exec app php artisan migrate
     ```
 
-6. Run database seeder:
+8. シーディング
     ```
-    php artisan db:seed
+    docker-compose exec app php artisan db:seed
     ```
-    NOTE: Because this project is dockerised, the previous command will set up the database so a sql dump is not needed. However, find a example sql file here: https://github.com/edgarmluzardoc/laravel-todo-api/blob/master/doc/mig_db_2019-06-04.sql
-
-7. Go to: http://localhost:8080/
-
-8. You are all set! You should see the default Lavarel welcome page.
+9. http://localhost:8080/ にアクセスしてLaravelのウェルカムページが表示されるか確認
 
 ## Testing endpoints
 
-1. Run the following on Postman:
+1. Postman起動:
 
     | Description | Method | URL | Params Required | Params Optional |
     |-|-|-|-|-|
@@ -62,7 +65,7 @@ Dockerを使用し、ローカルでAPIサーバーを構築し、Postmanなど�
     | Delete a task | DELETE | `http://localhost:8080/api/task/{taskId}` | `taskId` | N/A |
     | Mark a task as complete | PUT | `http://localhost:8080/api/task/{taskId}/completed?userId={userId}` | `taskId`, `userId` | N/A |
 
-    NOTE: Find an example collection (you can import it into Postman) for all endpoints here: https://github.com/edgarmluzardoc/laravel-todo-api/blob/master/doc/Todo%20API.postman_collection.json
+    NOTE: docディレクトリ配下にTodo%20API.postman_collection.jsonがあります。このファイルをPostmanでインポートするとコレクションとして登録してある上記エンドポイントをすぐに試せます。
 
 ## データベース情報
 - Database: `mig_db`
@@ -74,6 +77,4 @@ Dockerを使用し、ローカルでAPIサーバーを構築し、Postmanなど�
 Sequel PRO などのクライアントツールを使ってDBに接続してみましょう
 ![Sequel PROの例](https://github.com/rsb28206/learning/blob/main/doc/sequel.png)
 
-## Further optimisations
-
-For POST endpoint, the params can be passed as a payload in body in json format.
+PostmanでPOSTでTODOを新規作成・更新・削除などして、レコードが追加されたり更新されるのを確認しましょう

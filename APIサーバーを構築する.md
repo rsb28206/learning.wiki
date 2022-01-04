@@ -6,6 +6,11 @@ ReactでAPIを扱うため、バックエンドにも少し触れておきます
 Dockerを使用し、ローカルでAPIサーバーを構築し、PostmanなどのWeb APIのテストクライアントサービスで疎通確認までがゴールです。
 
 
+## 技術スタック
+・ PHP(Laravel)
+・ MySQL
+・ Docker
+
 ## 事前準備
 
 1. Dockerをインストール
@@ -57,13 +62,12 @@ Dockerを使用し、ローカルでAPIサーバーを構築し、Postmanなど�
 
     NOTE: Find an example collection (you can import it into Postman) for all endpoints here: https://github.com/edgarmluzardoc/laravel-todo-api/blob/master/doc/Todo%20API.postman_collection.json
 
-## Database credentials
-
+## データベース情報
 - Database: `mig_db`
 - Host: `127.0.0.1`
 - Username: `root`
 - Password: `secret`
-- Port: `33063`
+- Port: `33061`
 
 ## Further optimisations
 

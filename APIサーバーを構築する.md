@@ -1,11 +1,14 @@
-# TODO API with Laravel
+本記事では、
+ReactでAPIを扱うため、バックエンドにも少し触れておきます。
+あくまでもフロントエンド側の習得がメインなので、こちらにリソースは割きません。
+Dockerを使用し、ローカルでAPIサーバーを構築し、PostmanなどのWeb APIのテストクライアントサービスで疎通確認までがゴールです。
 
 ## 事前準備
 
 1. Dockerをインストール
 2. Postmanをインストール
 
-## How to setup
+## セットアップ
 
 1. 本レポジトリのCodeをクローンします repo: `git clone https://github.com/rsb28206/learning.git`
 2. ルートディレクトに移動します

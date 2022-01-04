@@ -7,8 +7,11 @@
 
 ## How to setup
 
-1. Clone this repo: `git clone git@github.com:edgarmluzardoc/laravel-todo-api.git`
-2. Go to the root directory of the repo you just cloned.
+1. 本レポジトリのCodeをクローンします repo: `git clone https://github.com/rsb28206/learning.git`
+2. ルートディレクトに移動します
+    ```
+    cd learning
+    ```
 3. Update your vendor files. Run:
     ```
     composer update

@@ -71,6 +71,7 @@ Dockerを使用し、ローカルでAPIサーバーを構築し、Postmanなど�
 - Password: `secret`
 - Port: `33061`
 
+Sequel PRO などのクライアントツールを使ってDBに接続してみましょう
 ![Sequel PROの例](https://github.com/rsb28206/learning/blob/main/doc/sequel.png)
 
 ## Further optimisations

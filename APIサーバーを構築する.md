@@ -71,7 +71,7 @@ Dockerを使用し、ローカルでAPIサーバーを構築し、Postmanなど�
 - Password: `secret`
 - Port: `33061`
 
-![Sequel PROの例](https://www.dropbox.com/s/vxbwy5e6oc2e05f/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202022-01-04%2012.20.47.png?dl=0)
+![Sequel PROの例](https://flic.kr/p/2mV8WSM)
 
 ## Further optimisations
 

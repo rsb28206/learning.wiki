@@ -67,7 +67,7 @@ Dockerを使用し、ローカルでAPIサーバーを構築し、Postmanなど�
     | Delete a task | DELETE | `http://localhost:8080/api/task/{taskId}` | `taskId` | N/A |
     | Mark a task as complete | PUT | `http://localhost:8080/api/task/{taskId}/completed?userId={userId}` | `taskId`, `userId` | N/A |
 
-    NOTE: docディレクトリ配下にTodo%20API.postman_collection.jsonがあります。このファイルをPostmanでインポートするとコレクションとして登録してある上記エンドポイントをすぐに試せます。
+    NOTE: docディレクトリ配下にTodo API.postman_collection.jsonがあります。このファイルをPostmanでインポートするとコレクションとして登録してある上記エンドポイントをすぐに試せます。
 
 ## データベース情報
 - Database: `mig_db`

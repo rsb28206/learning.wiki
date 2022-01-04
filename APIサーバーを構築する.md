@@ -7,14 +7,16 @@ Dockerを使用し、ローカルでAPIサーバーを構築し、Postmanなど�
 
 
 ## 技術スタック
+
 ・ PHP(Laravel)
 ・ MySQL
 ・ Docker
 
 ## 事前準備
 
-1. Dockerをインストール
-2. Postmanをインストール
+1. [Docker](https://docs.docker.com/get-docker/) をインストール
+2. [Postman](https://www.postman.com/downloads/) をインストール
+3. [Sequel PRO](https://www.sequelpro.com/) などのDBクライアントツールをインストール
 
 ## セットアップ
 
@@ -68,6 +70,8 @@ Dockerを使用し、ローカルでAPIサーバーを構築し、Postmanなど�
 - Username: `root`
 - Password: `secret`
 - Port: `33061`
+
+![Sequel PROの例](https://www.dropbox.com/s/vxbwy5e6oc2e05f/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202022-01-04%2012.20.47.png?dl=0)
 
 ## Further optimisations
 

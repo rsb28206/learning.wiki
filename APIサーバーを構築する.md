@@ -1,6 +1,8 @@
 本記事では、
 ReactでAPIを扱うため、バックエンドにも少し触れておきます。
 
+LaravelでAPIが作成されたものを用意しました。
+
 あくまでもフロントエンド側の習得がメインなので、こちらにリソースは割きません。
 
 Dockerを使用し、ローカルでAPIサーバーを構築し、PostmanなどのWeb APIのテストクライアントサービスで疎通確認までがゴールです。
@@ -41,12 +43,12 @@ Dockerを使用し、ローカルでAPIサーバーを構築し、Postmanなど�
 6. ベンダーインストール
     ```
     docker-compose exec app composer install
+    # 時間かかるかもしれません。途中で確認が入った場合は、[y]キー押下で進む。
     ```
 7. マイグレーション
     ```
     docker-compose exec app php artisan migrate
     ```
-
 8. シーディング
     ```
     docker-compose exec app php artisan db:seed
